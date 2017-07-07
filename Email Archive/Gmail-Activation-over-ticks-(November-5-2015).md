@@ -81,15 +81,17 @@
                                   <table cellspacing=0 cellpadding=0>
                                     <tr>
                                       <td align=center>
-                                        <a target=_blank href="?ui=2&amp;ik=a73c7dfe88&amp;view=att&amp;th=150d5439d6a9f963&amp;attid=0.1&amp;disp=inline&amp;realattid=f_igljyhij0&amp;safe=1&amp;zw">
-                                          <img class=thi src="?ui=2&amp;ik=a73c7dfe88&amp;view=att&amp;th=150d5439d6a9f963&amp;attid=0.1&amp;disp=thd&amp;realattid=f_igljyhij0&amp;safe=1&amp;zw">
+                                        <a target=_blank
+href="https://user-images.githubusercontent.com/2721307/27966923-f1571662-6338-11e7-8313-d65e366b5c62.png">
+                                          <img class=thi
+src="https://user-images.githubusercontent.com/2721307/27966923-f1571662-6338-11e7-8313-d65e366b5c62.png">
                                         </a>
                                       </td>
                                       <td width=7>
                                       </td>
                                       <td>
                                         <b>
-                                          ActivationOverTicks.png
+                                          <a href="https://user-images.githubusercontent.com/2721307/27966923-f1571662-6338-11e7-8313-d65e366b5c62.png">ActivationOverTicks.png</a>
                                         </b>
                                         <br/>
                                         277K

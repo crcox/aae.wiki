@@ -309,7 +309,7 @@
                                       </td>
                                       <td>
                                         <b>
-                                          HarmSeidenberg_PhonReps.pdf
+                                          <a href="https://github.com/crcox/aae/files/1131607/HarmSeidenberg_PhonReps.pdf">HarmSeidenberg_PhonReps.pdf</a>
                                         </b>
                                         <br/>
                                         50K

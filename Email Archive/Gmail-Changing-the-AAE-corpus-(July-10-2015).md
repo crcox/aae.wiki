@@ -205,7 +205,7 @@
                                           </td>
                                           <td>
                                             <b>
-                                              aae corpus features.pdf
+                                              <a href="https://github.com/crcox/aae/files/1131611/500dict_with_aae.txt">aae corpus features.pdf</a>
                                             </b>
                                             <br/>
                                             25K

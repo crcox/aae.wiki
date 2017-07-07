@@ -458,15 +458,17 @@
                                       <table cellspacing=0 cellpadding=0>
                                         <tr>
                                           <td align=center>
-                                            <a target=_blank href="?ui=2&amp;ik=a73c7dfe88&amp;view=att&amp;th=14d292c256ee1839&amp;attid=0.2&amp;disp=inline&amp;realattid=f_i9cplhou1&amp;safe=1&amp;zw">
-                                              <img class=thi src="?ui=2&amp;ik=a73c7dfe88&amp;view=att&amp;th=14d292c256ee1839&amp;attid=0.2&amp;disp=thd&amp;realattid=f_i9cplhou1&amp;safe=1&amp;zw">
+                                            <a target=_blank
+href="https://user-images.githubusercontent.com/2721307/27966918-f1199a1c-6338-11e7-81f2-f4e62b88cbc1.png">
+                                              <img class=thi
+src="https://user-images.githubusercontent.com/2721307/27966918-f1199a1c-6338-11e7-81f2-f4e62b88cbc1.png">
                                             </a>
                                           </td>
                                           <td width=7>
                                           </td>
                                           <td>
                                             <b>
-                                              test_acc.png
+                                              <a href="https://user-images.githubusercontent.com/2721307/27966918-f1199a1c-6338-11e7-81f2-f4e62b88cbc1.png">test_acc.png</a>
                                             </b>
                                             <br/>
                                             70K
@@ -480,15 +482,17 @@
                                       <table cellspacing=0 cellpadding=0>
                                         <tr>
                                           <td align=center>
-                                            <a target=_blank href="?ui=2&amp;ik=a73c7dfe88&amp;view=att&amp;th=14d292c256ee1839&amp;attid=0.3&amp;disp=inline&amp;realattid=f_i9cplhoz2&amp;safe=1&amp;zw">
-                                              <img class=thi src="?ui=2&amp;ik=a73c7dfe88&amp;view=att&amp;th=14d292c256ee1839&amp;attid=0.3&amp;disp=thd&amp;realattid=f_i9cplhoz2&amp;safe=1&amp;zw">
+                                            <a target=_blank
+href="https://user-images.githubusercontent.com/2721307/27966919-f11a5ca4-6338-11e7-9b69-9f39e4b9cf41.png">
+                                              <img class=thi
+src="https://user-images.githubusercontent.com/2721307/27966919-f11a5ca4-6338-11e7-9b69-9f39e4b9cf41.png">
                                             </a>
                                           </td>
                                           <td width=7>
                                           </td>
                                           <td>
                                             <b>
-                                              time_to_done.png
+                                              <a href="https://user-images.githubusercontent.com/2721307/27966919-f11a5ca4-6338-11e7-9b69-9f39e4b9cf41.png">time_to_done.png</a>
                                             </b>
                                             <br/>
                                             51K
@@ -764,15 +768,17 @@
                                       <table cellspacing=0 cellpadding=0>
                                         <tr>
                                           <td align=center>
-                                            <a target=_blank href="?ui=2&amp;ik=a73c7dfe88&amp;view=att&amp;th=14d438cec626f71e&amp;attid=0.2&amp;disp=inline&amp;realattid=f_i9cplhou1&amp;safe=1&amp;zw">
-                                              <img class=thi src="?ui=2&amp;ik=a73c7dfe88&amp;view=att&amp;th=14d438cec626f71e&amp;attid=0.2&amp;disp=thd&amp;realattid=f_i9cplhou1&amp;safe=1&amp;zw">
+                                            <a target=_blank
+href="https://user-images.githubusercontent.com/2721307/27966918-f1199a1c-6338-11e7-81f2-f4e62b88cbc1.png">
+                                              <img class=thi
+src="https://user-images.githubusercontent.com/2721307/27966918-f1199a1c-6338-11e7-81f2-f4e62b88cbc1.png">
                                             </a>
                                           </td>
                                           <td width=7>
                                           </td>
                                           <td>
                                             <b>
-                                              test_acc.png
+                                              <a href="https://user-images.githubusercontent.com/2721307/27966918-f1199a1c-6338-11e7-81f2-f4e62b88cbc1.png">test_acc.png</a>
                                             </b>
                                             <br/>
                                             70K
@@ -786,15 +792,17 @@
                                       <table cellspacing=0 cellpadding=0>
                                         <tr>
                                           <td align=center>
-                                            <a target=_blank href="?ui=2&amp;ik=a73c7dfe88&amp;view=att&amp;th=14d438cec626f71e&amp;attid=0.3&amp;disp=inline&amp;realattid=f_i9cplhoz2&amp;safe=1&amp;zw">
-                                              <img class=thi src="?ui=2&amp;ik=a73c7dfe88&amp;view=att&amp;th=14d438cec626f71e&amp;attid=0.3&amp;disp=thd&amp;realattid=f_i9cplhoz2&amp;safe=1&amp;zw">
+                                            <a target=_blank
+href="https://user-images.githubusercontent.com/2721307/27966919-f11a5ca4-6338-11e7-9b69-9f39e4b9cf41.png">
+                                              <img class=thi
+src="https://user-images.githubusercontent.com/2721307/27966919-f11a5ca4-6338-11e7-9b69-9f39e4b9cf41.png">
                                             </a>
                                           </td>
                                           <td width=7>
                                           </td>
                                           <td>
                                             <b>
-                                              time_to_done.png
+                                              <a href="https://user-images.githubusercontent.com/2721307/27966919-f11a5ca4-6338-11e7-9b69-9f39e4b9cf41.png">time_to_done.png</a>
                                             </b>
                                             <br/>
                                             51K

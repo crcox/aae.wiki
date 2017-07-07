@@ -231,15 +231,17 @@
                                       <table cellspacing=0 cellpadding=0>
                                         <tr>
                                           <td align=center>
-                                            <a target=_blank href="?ui=2&amp;ik=a73c7dfe88&amp;view=att&amp;th=15118ebf2ade875a&amp;attid=0.1&amp;disp=inline&amp;realattid=f_ih4bkds60&amp;safe=1&amp;zw">
-                                              <img class=thi src="?ui=2&amp;ik=a73c7dfe88&amp;view=att&amp;th=15118ebf2ade875a&amp;attid=0.1&amp;disp=thd&amp;realattid=f_ih4bkds60&amp;safe=1&amp;zw">
+                                            <a target=_blank
+href="https://user-images.githubusercontent.com/2721307/27966914-f1042aba-6338-11e7-8bc8-92c992009034.png">
+                                              <img class=thi
+src="https://user-images.githubusercontent.com/2721307/27966914-f1042aba-6338-11e7-8bc8-92c992009034.png">
                                             </a>
                                           </td>
                                           <td width=7>
                                           </td>
                                           <td>
                                             <b>
-                                              longerTimeWindow.png
+                                              <a href="https://user-images.githubusercontent.com/2721307/27966914-f1042aba-6338-11e7-8bc8-92c992009034.png">longerTimeWindow.png</a>
                                             </b>
                                             <br/>
                                             259K
@@ -253,15 +255,17 @@
                                       <table cellspacing=0 cellpadding=0>
                                         <tr>
                                           <td align=center>
-                                            <a target=_blank href="?ui=2&amp;ik=a73c7dfe88&amp;view=att&amp;th=15118ebf2ade875a&amp;attid=0.2&amp;disp=inline&amp;realattid=f_ih4bkdt51&amp;safe=1&amp;zw">
-                                              <img class=thi src="?ui=2&amp;ik=a73c7dfe88&amp;view=att&amp;th=15118ebf2ade875a&amp;attid=0.2&amp;disp=thd&amp;realattid=f_ih4bkdt51&amp;safe=1&amp;zw">
+                                            <a target=_blank
+href="https://user-images.githubusercontent.com/2721307/27966917-f1193dba-6338-11e7-96de-18abc2efa356.png">
+                                              <img class=thi
+src="https://user-images.githubusercontent.com/2721307/27966917-f1193dba-6338-11e7-96de-18abc2efa356.png">
                                             </a>
                                           </td>
                                           <td width=7>
                                           </td>
                                           <td>
                                             <b>
-                                              TickByInput.png
+                                              <a href="https://user-images.githubusercontent.com/2721307/27966917-f1193dba-6338-11e7-96de-18abc2efa356.png">TickByInput.png</a>
                                             </b>
                                             <br/>
                                             287K

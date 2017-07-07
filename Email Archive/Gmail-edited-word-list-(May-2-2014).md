@@ -152,7 +152,7 @@
                                       </td>
                                       <td>
                                         <b>
-                                          long monosyllabic wordlist.txt
+                                          <a href="https://github.com/crcox/aae/files/1131609/long.monosyllabic.wordlist.txt">long monosyllabic wordlist.txt</a>
                                         </b>
                                         <br/>
                                         52K
@@ -483,7 +483,7 @@
                                       </td>
                                       <td>
                                         <b>
-                                          replacement.docx
+                                          <a href="https://github.com/crcox/aae/files/1131610/replacement.docx">replacement.docx</a>
                                         </b>
                                         <br/>
                                         52K
@@ -1224,7 +1224,7 @@
                                       </td>
                                       <td>
                                         <b>
-                                          fk.alpha.txt
+                                          <a href="https://github.com/crcox/aae/files/1131621/fk.alpha.txt">fk.alpha.txt</a>
                                         </b>
                                         <br/>
                                         6213K
@@ -1601,7 +1601,7 @@
                                       </td>
                                       <td>
                                         <b>
-                                          500dict_with_aae.txt
+                                          <a href="https://github.com/crcox/aae/files/1131611/500dict_with_aae.txt">500dict_with_aae.txt</a>
                                         </b>
                                         <br/>
                                         24K

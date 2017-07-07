@@ -144,7 +144,7 @@
                                       </td>
                                       <td>
                                         <b>
-                                          supplemental from earlier version.pdf
+                                          <a href="https://github.com/crcox/aae/files/1131615/Daragh-supplemental-from-earlier-version.pdf">supplemental from earlier version.pdf</a>
                                         </b>
                                         <br/>
                                         299K
