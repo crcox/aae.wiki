@@ -9,7 +9,8 @@
       <table width=100% cellpadding=0 cellspacing=0 border=0>
         <tr height=14px>
           <td width=143>
-            <img src="//www.gmail.com/mail/help/images/logonew.gif" width=143 height=59 alt="Gmail" class="logo">
+                https://www.gmail.com/mail/help/images/logonew.gif
+            <img src="https://www.gmail.com/mail/help/images/logonew.gif" width=143 height=59 alt="Gmail" class="logo">
           </td>
           <td align=right>
             <font size=-1 color=#777>
