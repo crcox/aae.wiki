@@ -208,3 +208,19 @@ pronunciations between dialects.
     n.diff + m = M
     n.same + p = (N - M)
 ```
+
+Samples can also be populated from a pre-defined list. See
+[vignettes/InitializeDatabase.py](vignettes/InitializeDatabase.py) for
+examples of how to define Samples.
+
+#### Child Samples
+When populating the database with the phonological codes associated with
+a particular dialect, the rules which define the dialect are applied
+100% of the time. It may be desireable to have rules applied
+probabilistically. Currently, this is done with child samples. A child
+sample is basically a copy of an existing sample, where a fixed
+proportion of the time pronunciations are reverted back to the standard
+dialect (for a random subset of words).
+
+The creation of child samples is also demonstrated in
+[vignettes/InitializeDatabase.py](vignettes/InitializeDatabase.py).
