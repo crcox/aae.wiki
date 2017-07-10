@@ -101,7 +101,19 @@ grapheme.  Only by combining these pieces of information are we able to
 come to the full representation: 14 orthographic units * 26
 representational units per grapheme yields 364 units total.
 
+Below is a diagram of the tables referenced above, with their
+interconnections ([key to reading connections](https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/ER-diagram-symbols-and-meaning/ERD_notation-416x315.PNG)), excluding words.
+
+![orthography_diagram](https://user-images.githubusercontent.com/2721307/28019833-3a02668a-657a-11e7-83e5-b6853239506d.png)
+
 ### Accents
+Accents are the phological equivalent of alphabets within the
+database... fully admitting that this does not make intuitive sense when
+we take these terms at face value. But, here is the connection: in the
+above example, where we `JOIN`ed each grapheme with a LENS training
+pattern, the 
+
+![phonology_diagram](https://user-images.githubusercontent.com/2721307/28019834-3a1de392-657a-11e7-8f93-7e9cd31d12ba.png)
 ### Rules
 ### Phonemes
 ### Phonology
