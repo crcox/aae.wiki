@@ -1,5 +1,3 @@
-# Database Structure and Logic
-
 The database exists to solve multiple major problems the weight down
 this project. These fall basically into two classes:
 
@@ -9,32 +7,32 @@ this project. These fall basically into two classes:
 In the following, I will outline and motivate the design of the
 database.
 
-## Database Elements
+# Database Elements
 
-### Corpora
+## Corpora
 A collection of words is a corpus.
 
-### Words
+## Words
 Each word within a corpus is kind of an abstract token, which will be
 expressed in terms of an alphabet and a set of phonemes.
 
-### Alphabets
+## Alphabets
 Alphabets are composed of letters, which are refered to as graphemes
 within the database (to emphasize the representational similarity to
 phonemes).
 
-### Graphemes
+## Graphemes
 Graphemes are the "shallow", "intuitive" representations of the
 orthography. So the alphabet "English" might have the grapheme "a". But
 of course, LENS doesn't know what to make of the grapheme "a". We need
 to represent "a" in terms of a numeric code that can be used as a
 training pattern for the network.
 
-### Grapheme representations
+## Grapheme representations
 Grapheme representations are the literal training patterns associated
 with each grapheme.
 
-### Orthography
+## Orthography
 An orthographic code is a collection of graphemes.
 
 At this point, it might help to take an example. Let's follow the word
@@ -106,7 +104,7 @@ interconnections ([key to reading connections](https://d2slcw3kip6qmk.cloudfront
 
 ![orthography_diagram](https://user-images.githubusercontent.com/2721307/28019833-3a02668a-657a-11e7-83e5-b6853239506d.png)
 
-### Accents
+## Accents
 Accents are the phological equivalent of alphabets within the
 database... fully admitting that this does not make intuitive sense when
 we take these terms at face value. But, here is the connection. In the
@@ -124,7 +122,7 @@ other.
 The major difference between orthography and phonology within the
 database is that phonology also has dialect level variance/manipulations.
 
-### Dialects
+## Dialects
 Dialects are manipulations at the level of the phonology, before being
 implemented into training patterns by being "processed" through a
 particular accent. Dialect manipulations involve applying rules that
@@ -154,7 +152,7 @@ similarity to be easily queried, dialect variants are stored within the
 database rather than being computed online (which would save on space,
 but slow down such queries considerably).
 
-### Rules
+## Rules
 Rules are basically keys that trigger behavior in some other code.
 Unlike how full LENS training patters can be generated "on the fly" by
 joining different tables together within the database, the affects of
@@ -164,19 +162,19 @@ rule is added to the database (which literally just involves registering
 a string in the `rules` table), a new procedure of the same name should
 be written in `aae/rules.py`.
 
-### Phonemes
+## Phonemes
 Phonemes are just like graphemes.
 
-### Phoneme representations
+## Phoneme representations
 Phoneme representations are just like grapheme representations. They are
 associated with particular accents.
 
-### Phonology
+## Phonology
 Just like orthography, except that while a word within a corpus will
 have a single orthographic pattern, a word within a corpus might have
 multiple phonological patterns associated with various dialects.
 
-### Samples
+## Samples
 Samples are subsets of the full corpus. By refitting models using
 various samples of the full corpus, we can help ensure that results are
 not carried by a weird sub-set of items.
@@ -213,7 +211,7 @@ Samples can also be populated from a pre-defined list. See
 [vignettes/InitializeDatabase.py](https://github.com/crcox/aae/blob/master/vignettes/InitializeDatabase.py#L61) for
 examples of how to define Samples.
 
-#### Child Samples
+### Child Samples
 When populating the database with the phonological codes associated with
 a particular dialect, the rules which define the dialect are applied
 100% of the time. It may be desireable to have rules applied
