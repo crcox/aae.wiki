@@ -210,7 +210,7 @@ pronunciations between dialects.
 ```
 
 Samples can also be populated from a pre-defined list. See
-[vignettes/InitializeDatabase.py](vignettes/InitializeDatabase.py) for
+[vignettes/InitializeDatabase.py](https://github.com/crcox/aae/blob/master/vignettes/InitializeDatabase.py#L61) for
 examples of how to define Samples.
 
 #### Child Samples
@@ -223,4 +223,4 @@ proportion of the time pronunciations are reverted back to the standard
 dialect (for a random subset of words).
 
 The creation of child samples is also demonstrated in
-[vignettes/InitializeDatabase.py](vignettes/InitializeDatabase.py).
+[vignettes/InitializeDatabase.py](https://github.com/crcox/aae/blob/master/vignettes/InitializeDatabase.py#L87).
