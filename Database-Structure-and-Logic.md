@@ -1,4 +1,4 @@
-The database exists to solve multiple major problems the weight down
+The database exists to solve multiple major problems that weight down
 this project. These fall basically into two classes:
 
   1. The combinatorial complexity of the input.
