@@ -109,13 +109,102 @@ interconnections ([key to reading connections](https://d2slcw3kip6qmk.cloudfront
 ### Accents
 Accents are the phological equivalent of alphabets within the
 database... fully admitting that this does not make intuitive sense when
-we take these terms at face value. But, here is the connection: in the
-above example, where we `JOIN`ed each grapheme with a LENS training
-pattern, the 
+we take these terms at face value. But, here is the connection. In the
+context of this database, an Alphabet is a particular mapping between
+orthgraphic units (graphemes) and LENS training patterns. An accent is a
+particular mapping between phonological units (phonemes) and LENS
+training patterns.
+
+Compare the diagram of phonology-related tables and connections to the
+orthographic one above. It is clear that the structures mirror each
+other.
 
 ![phonology_diagram](https://user-images.githubusercontent.com/2721307/28019834-3a1de392-657a-11e7-8f93-7e9cd31d12ba.png)
+
+The major difference between orthography and phonology within the
+database is that phonology also has dialect level variance/manipulations.
+
+### Dialects
+Dialects are manipulations at the level of the phonology, before being
+implemented into training patterns by being "processed" through a
+particular accent. Dialect manipulations involve applying rules that
+add, drop, or swap phonemes when certain conditions are met. These
+change the phonological code, before it is translated phoneme-by-phoneme
+in to a LENS training pattern.
+
+In the context of the database, Dialects are associated with Rules and
+Phonological codes. Technically, Dialects, Rules, and Phonological codes
+are defined within the database such that a Dialect can have many rules,
+a rule can be employed in multiple dialect definitions, and if the same
+phonological code is yielded by multiple dialects, a phonology can
+belong to multiple dialects. This rat's nest of many-to-many
+relationships is motivated by two main concerns. For one, it highlights
+which phonologies are conserved across which dialects. So it is natural
+to ask which phonological codes are held in common across various
+dialects without needing to actually run a procedure and check the codes
+(which would be more computationally intensive). For another, it means
+that data redundancy is kept low---the table of phonological codes will
+only contain unique phonologies, and the table will not double in size
+every time a dialect is added (unless every pronunciation is different
+between the two).
+
+Because the phonological codes associated with each dialect are computed
+externally to the database, and but we want information about dialect
+similarity to be easily queried, dialect variants are stored within the
+database rather than being computed online (which would save on space,
+but slow down such queries considerably).
+
 ### Rules
+Rules are basically keys that trigger behavior in some other code.
+Unlike how full LENS training patters can be generated "on the fly" by
+joining different tables together within the database, the affects of
+rules on the phonology are realized through external processes.
+Specifically, rules are implemented withing `aae/rules.py`. If a new
+rule is added to the database (which literally just involves registering
+a string in the `rules` table), a new procedure of the same name should
+be written in `aae/rules.py`.
+
 ### Phonemes
+Phonemes are just like graphemes.
+
+### Phoneme representations
+Phoneme representations are just like grapheme representations. They are
+associated with particular accents.
+
 ### Phonology
-### Orthography
+Just like orthography, except that while a word within a corpus will
+have a single orthographic pattern, a word within a corpus might have
+multiple phonological patterns associated with various dialects.
+
 ### Samples
+Samples are subsets of the full corpus. By refitting models using
+various samples of the full corpus, we can help ensure that results are
+not carried by a weird sub-set of items.
+
+Samples can also be composed psuedo-randomly. For example, a sample of
+500 words with 250 words that differ between two dialects and which have
+20 homophones in the root dialect can be obtained using the function
+defined in aae/sample.py called `subcorpus`.
+
+The sampling procedure is as follows:
+Let's say that N is the target sample size, n is the target number of
+homophones, and M is the target number of items that have different
+pronunciations between dialects.
+
+    1. Divide the corpus into words that have the same pronunciation and
+       those that have different pronunciations. Set these lists to the
+       side.
+    2. Identify the words that are homophones in the "standard"/root dialect.
+    3. Sample n homophones at random.
+    4. Determine how many of those homophones have a different
+       pronunciation between dialects. Let's call those values n.same
+       and n.diff.
+    5. Sample m words from the list comprised of words pronounced the
+       differently between dialects, and p words from the list comprised of
+       words pronounced similarity between dialects, such that:
+
+```
+    n + m + p = N
+    n.diff + m = M
+    n.same + p = (N - M)
+```
