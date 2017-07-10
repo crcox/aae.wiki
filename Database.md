@@ -191,17 +191,17 @@ Let's say that N is the target sample size, n is the target number of
 homophones, and M is the target number of items that have different
 pronunciations between dialects.
 
-    1. Divide the corpus into words that have the same pronunciation and
-       those that have different pronunciations. Set these lists to the
-       side.
-    2. Identify the words that are homophones in the "standard"/root dialect.
-    3. Sample n homophones at random.
-    4. Determine how many of those homophones have a different
-       pronunciation between dialects. Let's call those values n.same
-       and n.diff.
-    5. Sample m words from the list comprised of words pronounced the
-       differently between dialects, and p words from the list comprised of
-       words pronounced similarity between dialects, such that:
+  1. Divide the corpus into words that have the same pronunciation and
+     those that have different pronunciations. Set these lists to the
+     side.
+  2. Identify the words that are homophones in the "standard"/root dialect.
+  3. Sample n homophones at random.
+  4. Determine how many of those homophones have a different
+     pronunciation between dialects. Let's call those values n.same
+     and n.diff.
+  5. Sample m words from the list comprised of words pronounced the
+     differently between dialects, and p words from the list comprised of
+     words pronounced similarity between dialects, such that:
 
 ```
     n + m + p = N
