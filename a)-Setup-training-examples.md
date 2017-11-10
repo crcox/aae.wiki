@@ -6,6 +6,7 @@ There is a python command-line tool called `buildNetFiles` (`aae/bin/buildNetFil
 
 ```
 python C:\Users\mbmhscc4\GitHub\aae\bin\buildNetFiles.py -D C:\Users\mbmhscc4\GitHub\aae\aae\database\initial.db params.json
+
 ```
 
 The `params.json` contains all the parameters that you need to generate everything. Below is an example `stub.yaml` file, which would be processed with `condortools/setupJobs` to generate one or more `params.json` files. The `stub.yaml` is slightly adapted from `aae/examples/stub.yaml`.
@@ -13,7 +14,9 @@ The `params.json` contains all the parameters that you need to generate everythi
 For example:
 
 ```
-python C:\Users\mbmhscc4\GitHub\condortools\setupJobs stub.
+python C:\Users\mbmhscc4\GitHub\condortools\setupJobs stub.yaml
+
+```
 
 ```yaml
 # NETWORK ARCHITECTURE
