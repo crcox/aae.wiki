@@ -5,8 +5,9 @@ Network architectures are defined and stored in `aae/aae/networks`, and they can
 There is a python command-line tool called `buildNetFiles` (`aae/bin/buildNetFiles.py`), which can be called like (on Windows):
 
 ```
-python C:\Users\mbmhscc4\GitHub\aae\bin\buildNetFiles.py -D C:\Users\mbmhscc4\GitHub\aae\aae\database\initial.db params.json
-
+python C:\Users\mbmhscc4\GitHub\aae\bin\buildNetFiles.py    \
+    -D C:\Users\mbmhscc4\GitHub\aae\aae\database\initial.db \
+    params.json
 ```
 
 The `params.json` contains all the parameters that you need to generate everything. Below is an example `stub.yaml` file, which would be processed with `condortools/setupJobs` to generate one or more `params.json` files. The `stub.yaml` is slightly adapted from `aae/examples/stub.yaml`.
@@ -15,7 +16,6 @@ For example:
 
 ```
 python C:\Users\mbmhscc4\GitHub\condortools\setupJobs stub.yaml
-
 ```
 
 ```yaml
