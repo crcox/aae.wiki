@@ -9,7 +9,7 @@ git clone https://github.com/crcox/aae.git
 ```
 
 # Install the code (so that Python can find it from anywhere on your system)
-The previous step will have created 4 new directories in your current directory: `lens`, `lensapi`, `condortools`, and `aae`. Go into each and run the following command:
+The previous step will have created 4 new directories in your current directory: `lens`, `lensapi`, `condortools`, and `aae`. Go into `lensapi`, `condortools`, and `aae`, and within each run the following command:
 
 ```
 python setup.py develop --user
